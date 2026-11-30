@@ -2,7 +2,7 @@
 
 ## ¿Qué es Active Directory?
 
-Active Directory es un servicio de Windows Server 2022 que permite administrar de forma centralizada los usuarios, equipos y recursos de una red.
+Active Directory permite administrar los usuarios, equipos y recursos de una red de forma centralizada.
 
 ## Instalación de Active Directory
 
@@ -14,30 +14,18 @@ Active Directory es un servicio de Windows Server 2022 que permite administrar d
 6. Creamos un nuevo bosque y reiniciamos el servidor.
 
 ::: tip Recomendación
-Antes de instalar Active Directory debemos configurar una dirección IP estática en el servidor.
+Es recomendable configurar una dirección IP estática antes de instalar Active Directory.
 :::
 
-## Instalación mediante PowerShell
+## Administrador del servidor
 
-También podemos instalar el servicio utilizando el siguiente comando:
+<div style="display: grid; grid-template-columns: 1fr 2fr; gap: 20px; align-items: center;">
+  <img src="/capturas/active-directory.png" alt="Active Directory">
+  <p>Desde el Administrador del servidor podemos comprobar que Active Directory está instalado y gestionar los servicios del dominio.</p>
+</div>
+
+## Instalación mediante PowerShell
 
 ```powershell
 Install-WindowsFeature AD-Domain-Services -IncludeManagementTools
 ```
-## Administrador del servidor
-
-<div class="dos-columnas">
-  <img :src="$withBase('/capturas/active-directory.png')" alt="Active Directory">
-  <div>
-    Desde el Administrador del servidor podemos gestionar los servicios y comprobar que Active Directory está instalado correctamente.
-  </div>
-</div>
-
-<style>
-.dos-columnas {
-  display: grid;
-  grid-template-columns: 1fr 2fr;
-  gap: 20px;
-  align-items: center;
-}
-</style>
